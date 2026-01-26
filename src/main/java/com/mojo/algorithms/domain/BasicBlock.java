@@ -14,7 +14,7 @@ public class BasicBlock<T extends InstructionLike> implements Identifiable {
     @Getter
     private final List<T> instructions = new ArrayList<>();
     private final String id;
-    private Map<String, Object> properties;
+    private final Map<String, Object> properties;
 
     public BasicBlock(String id) {
         this(id, ImmutableMap.of());
