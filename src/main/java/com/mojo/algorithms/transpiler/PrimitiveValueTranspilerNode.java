@@ -8,15 +8,15 @@ import lombok.Getter;
 
 @Getter
 public class PrimitiveValueTranspilerNode extends TranspilerNode {
-    private final TypedRecord value;
+  private final TypedRecord value;
 
-    public PrimitiveValueTranspilerNode(TypedRecord value) {
-        super(ImmutableList.of(SemanticCategory.REFERENCE));
-        this.value = value;
-    }
+  public PrimitiveValueTranspilerNode(TypedRecord value) {
+    super(ImmutableList.of(SemanticCategory.REFERENCE));
+    this.value = value;
+  }
 
-    @Override
-    public String description() {
-        return String.format("primitive(%s)", value.value());
-    }
+  @Override
+  public String description() {
+    return String.format("primitive(%s)", value.value());
+  }
 }

@@ -5,19 +5,22 @@ import com.mojo.algorithms.domain.SemanticCategory;
 import com.mojo.algorithms.domain.TranspilerNode;
 
 public abstract class LocationNode extends TranspilerNode {
-    public static LocationNode NULL = new LocationNode() {
+  public static LocationNode NULL =
+      new LocationNode() {
         @Override
         public String name() {
-            return "NULL";
+          return "NULL";
         }
 
         @Override
         public String description() {
-            return "[NULL]";
+          return "[NULL]";
         }
-    };
-    public LocationNode() {
-        super(ImmutableList.of(SemanticCategory.ADDRESS));
-    }
-    public abstract String name();
+      };
+
+  public LocationNode() {
+    super(ImmutableList.of(SemanticCategory.ADDRESS));
+  }
+
+  public abstract String name();
 }

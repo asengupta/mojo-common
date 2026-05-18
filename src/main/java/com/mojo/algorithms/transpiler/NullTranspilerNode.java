@@ -5,12 +5,12 @@ import com.mojo.algorithms.domain.SemanticCategory;
 import com.mojo.algorithms.domain.TranspilerNode;
 
 public class NullTranspilerNode extends TranspilerNode {
-    public NullTranspilerNode() {
-        super(ImmutableList.of(SemanticCategory.NULL));
-    }
+  public NullTranspilerNode() {
+    super(ImmutableList.of(SemanticCategory.NULL));
+  }
 
-    @Override
-    public String description() {
-        return "NULL";
-    }
+  @Override
+  public String description() {
+    return "NULL";
+  }
 }

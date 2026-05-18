@@ -1,7 +1,6 @@
 package com.mojo.algorithms.visualisation;
 
 import com.google.common.collect.ImmutableList;
-
 import java.io.IOException;
 import java.util.logging.Logger;
 
@@ -24,19 +23,36 @@ dot -Kdot -v5 -Gsize=800,800\! -Goverlap=scale -Tsvg  -Gnodesep-0.5 -Granksep=0.
  */
 
 public class GraphGenerator {
-    private static final java.util.logging.Logger LOGGER = Logger.getLogger(GraphGenerator.class.getName());
-    private final FlowchartOutputFormat outputFormat;
+  private static final java.util.logging.Logger LOGGER =
+      Logger.getLogger(GraphGenerator.class.getName());
+  private final FlowchartOutputFormat outputFormat;
 
-    public GraphGenerator(FlowchartOutputFormat outputFormat) {
-        this.outputFormat = outputFormat;
-    }
+  public GraphGenerator(FlowchartOutputFormat outputFormat) {
+    this.outputFormat = outputFormat;
+  }
 
-    public void generateImage(String dotFilePath, String imageOutputPath) throws IOException, InterruptedException {
-        ImmutableList<String> graphGenerationCommand = ImmutableList.of("dot", "-Kdot", "-v5", "-Gsize=800,800\\!", "-Goverlap=scale", "-T" + outputFormat.extension(), "-Gnodesep-0.5", "-Granksep=0.5", "-Gpack=true", String.format("-Gsplines=%s", outputFormat.lineStyle()), dotFilePath, String.format("-o%s", imageOutputPath));
-//        String graphGenerationCommand = String.format("dot -Kdot -v5 -Gsize=800,800\\! -Goverlap=scale -Tpng -Gnslimit=7 -Gnslimit1=7 -Gnodesep-0.5 -Granksep=0.5 -Gmaxiter=5000 -Gsplines=line %s -o%s", dotFilePath, graphOutputPath);
-        Process p = new ProcessBuilder(graphGenerationCommand).inheritIO().start();
-        int rc = p.waitFor();
-//        Process pr = rt.exec(graphGenerationCommand);
-        LOGGER.info("Completed graph generation");
-    }
+  public void generateImage(String dotFilePath, String imageOutputPath)
+      throws IOException, InterruptedException {
+    ImmutableList<String> graphGenerationCommand =
+        ImmutableList.of(
+            "dot",
+            "-Kdot",
+            "-v5",
+            "-Gsize=800,800\\!",
+            "-Goverlap=scale",
+            "-T" + outputFormat.extension(),
+            "-Gnodesep-0.5",
+            "-Granksep=0.5",
+            "-Gpack=true",
+            String.format("-Gsplines=%s", outputFormat.lineStyle()),
+            dotFilePath,
+            String.format("-o%s", imageOutputPath));
+    //        String graphGenerationCommand = String.format("dot -Kdot -v5 -Gsize=800,800\\!
+    // -Goverlap=scale -Tpng -Gnslimit=7 -Gnslimit1=7 -Gnodesep-0.5 -Granksep=0.5 -Gmaxiter=5000
+    // -Gsplines=line %s -o%s", dotFilePath, graphOutputPath);
+    Process p = new ProcessBuilder(graphGenerationCommand).inheritIO().start();
+    int rc = p.waitFor();
+    //        Process pr = rt.exec(graphGenerationCommand);
+    LOGGER.info("Completed graph generation");
+  }
 }

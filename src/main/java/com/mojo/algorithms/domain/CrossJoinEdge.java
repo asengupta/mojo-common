@@ -1,5 +1,3 @@
 package com.mojo.algorithms.domain;
 
-public class CrossJoinEdge extends JoinEdge {
-
-}
+public class CrossJoinEdge extends JoinEdge {}

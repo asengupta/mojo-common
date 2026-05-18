@@ -1,0 +1,12 @@
+fileignoreconfig:
+- filename: src/main/java/com/mojo/algorithms/task/ReachingConditionDefinitionTask.java
+  checksum: 652a1b93b45f15de524e48eff297c4a3ef5545db3cd09f5f30f7e399ddcfd356
+- filename: src/main/java/com/mojo/algorithms/task/BuildDominatorsTask.java
+  checksum: ed621d396896b202eee01f5fe864a10602eeef7a42ad9fe007e080509d776898
+- filename: src/main/java/com/mojo/algorithms/task/BuildDJTreeTask.java
+  checksum: 4b304e164d9e4836e2f66500bdd239d7224172135fabfd8f00560dc5a4d6d039
+- filename: src/main/java/com/mojo/algorithms/task/DepthFirstSearchOrderingTask.java
+  checksum: 8edfa741f91184f7153b1a52cbc9210e3c98a18bf9be7c2afb147ce201db2776
+- filename: src/main/java/com/mojo/algorithms/task/LoopBodyDetectionTask.java
+  checksum: 0acada49c5f7a06a6bb86b1044f5fa735af18336fc63a9c0325f83871eaf4550
+version: "1.0"

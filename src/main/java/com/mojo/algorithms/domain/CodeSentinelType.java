@@ -1,5 +1,7 @@
 package com.mojo.algorithms.domain;
 
 public enum CodeSentinelType {
-    ENTER, EXIT, BODY
+  ENTER,
+  EXIT,
+  BODY
 }

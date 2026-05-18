@@ -1,4 +1,3 @@
 package com.mojo.algorithms.domain.exception;
 
-public class CyclicGraphException extends RuntimeException {
-}
+public class CyclicGraphException extends RuntimeException {}
